@@ -35,5 +35,5 @@ Every time you want to run the bot you need to execute the same command in 6. ab
 # Updating
 If the bot worked once updating will be easy
 
-- Manual: Download the newest zip file, copy your `config.py` from the existing folder to another location, make a copy `config.example.py` and redo step 6 above with the information from your old `config.py`. You can also just paste your old config but that might lead to issues if anything changes later on.
-- Automatic: Install `git` or `github` and just pull from the master branch for a stable release :)
+- Manual: Download the newest zip file, copy your `config.py` from the existing folder to another location, make a copy `config.example.py` and redo step 6 above with the information from your old `config.py`. You can also just paste your old config but that might lead to issues if anything changes later on. Then run the bot again.
+- Automatic: Install `git` or `github` and just pull from the master branch for a stable release :). Run the bot again.
