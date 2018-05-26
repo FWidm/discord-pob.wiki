@@ -1,5 +1,5 @@
-# Usage For Beginners (Windows/Powershell) - Thanks to Discordian#1891
-
+# Usage For Beginners (Windows/Powershell)
+Courtesy of Discordian#1891
 1. Download and install the latest version  of python from(https://www.python.org/downloads/)
 	- [Guide](https://docs.python.org/3/using/windows.html)
 2. Click the green Clone or download button and select download zip 
